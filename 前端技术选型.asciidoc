@@ -7,7 +7,7 @@
 
 React 的 Web 生态构成
 
-=== 1，路由 
+=== 1 路由 
 react的路由解决方案有多个，推荐react-router-dom。另外，推荐使用react-router-redux 搭配使用，保持路由器与应用程序状态同步。
 
 2，状态管理器 
@@ -56,14 +56,14 @@ TypeScript是微软开源的JavaScript 的一个超集，主要提供了类型�
 
 对统一处理业务逻辑，尤其是异步的处理。redux-saga可以用于管理 action，处理异步逻辑。可测试、可 mock、声明式的指令。
 
-6，mock(node or json mock server)
+6 mock(node or json mock server)
 
 基于react的开发，几乎都是前后端分离，通过mock后端的接口，可以加快前端的开发效率。构建mock接口，可以通过现有的json mock server比如: jsonyeah
 
-7，fetch数据：
+7 fetch 数据：
 
-相比ajax来说，fetch的使用更加方便，在项目中，推荐使用fetch的官方实现 ;
+相比 Ajax 来说，fetch 的使用更加方便，在项目中，推荐使用 fetch 的官方实现;
 
-8，react项目构建 
+8 react 项目构建 
 
 前端构建工具有很多种，pilot项目使用的webpack是强大的项目构建工具。这也是react官方推荐的构建工具。
